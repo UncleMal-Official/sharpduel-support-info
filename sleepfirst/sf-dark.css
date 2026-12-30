@@ -1,0 +1,49 @@
+/* Sleep First — site-wide dark mode (pure CSS, injected via <style>@import per page). */
+
+/* base */
+html, body { background:#0f1830 !important; }
+
+/* flatten content sections to deep navy (brand navy bands stay navy; image sections handled below) */
+.fullSection.c-section, .c-section { background-color:#0f1830 !important; }
+
+/* section background images: darken with a navy scrim so overlaid text stays crisp */
+.bgCover { box-shadow: inset 0 0 0 2000px rgba(13,20,42,.82) !important; }
+
+/* content text -> light */
+.c-section :is(.c-heading, .c-text, h1,h2,h3,h4,h5,h6, p, li, blockquote, label) { color:#e8eef9 !important; }
+.c-section :is(.c-heading, .c-text) :is(span,strong,b,em,font) { color:inherit !important; }
+.c-section a:not([class*="button"]):not([class*="btn"]):not(.cbutton) { color:#e8eef9 !important; }
+
+/* cards: lift text-bearing rows slightly off the section for structure */
+.c-section .c-row.shadow-1,
+.c-section .c-row[class*="radius"]:not([class*="radius0"]),
+.c-section .c-column.shadow-1,
+.c-section .c-column[class*="radius"]:not([class*="radius0"]) {
+  background-color:#17224a !important;
+  border:1px solid rgba(120,150,220,.16) !important;
+}
+
+/* logos/product images INSIDE cards sit on clean white chips so dark marks read on navy
+   (scoped to card rows/columns, so full-bleed lifestyle photos in plain layout columns are untouched) */
+.c-section .c-row.shadow-1 img,
+.c-section .c-row[class*="radius"]:not([class*="radius0"]) img,
+.c-section .c-column.shadow-1 img,
+.c-section .c-column[class*="radius"]:not([class*="radius0"]) img {
+  background:#ffffff !important;
+  border-radius:12px !important;
+  padding:10px !important;
+  box-sizing:border-box !important;
+}
+
+/* footer (global ids) */
+#section-TVzfTBgGGa, #section-E5W-LAL8iG { background-color:#0f1830 !important; border-top:1px solid rgba(120,150,220,.14) !important; }
+#section-TVzfTBgGGa a, #section-E5W-LAL8iG a { color:#aeb9d6 !important; }
+#section-TVzfTBgGGa a:hover, #section-E5W-LAL8iG a:hover { color:#fff !important; }
+
+/* header FIND A STORE button text navy on its light pill (global id) */
+#button-Ztn1h2S_5z_btn, #button-Ztn1h2S_5z_btn * { color:#1d295a !important; }
+
+/* blog cards */
+.blog-column-container { background-color:#17224a !important; border:1px solid rgba(120,150,220,.18) !important; border-radius:14px !important; overflow:hidden !important; }
+.blog-column-container :is(.blog-item-heading, .blog-item-subtexts, h1,h2,h3,h4,h5,h6,p,span,a) { color:#e8eef9 !important; }
+.blog-item-description, .compact-more-button, .blog-item-category { display:none !important; }
