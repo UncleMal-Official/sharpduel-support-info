@@ -43,6 +43,18 @@ html, body { background:#0f1830 !important; }
 /* header FIND A STORE button text navy on its light pill (global id) */
 #button-Ztn1h2S_5z_btn, #button-Ztn1h2S_5z_btn * { color:#1d295a !important; }
 
+/* FAQ accordion (GHL hl-faq): closed bars are white — force navy so the white question text reads */
+.hl-faq-child-heading { background-color:#17224a !important; }
+.hl-faq-child-heading, .hl-faq-child-heading-text, .hl-faq-child-heading-icon { color:#e8eef9 !important; }
+.hl-faq-child-panel, .hl-faq-child-panel * { color:#e8eef9 !important; }
+.hl-faq-child-panel { background-color:#0f1830 !important; }
+.hl-faq-child, .hl-faq-child-heading { border-color:rgba(120,150,220,.18) !important; }
+
+/* forms (GHL c-form): labels/headings use their own classes — force them light on navy, keep input text dark on white fields */
+.c-form :is(label, legend, .field-label, .c-heading, .c-text, h1,h2,h3,h4,h5,h6, p, span) { color:#e8eef9 !important; }
+.c-form :is(input, textarea, select) { color:#15203f !important; }
+.c-form :is(input, textarea, select)::placeholder { color:#6b7280 !important; }
+
 /* blog cards */
 .blog-column-container { background-color:#17224a !important; border:1px solid rgba(120,150,220,.18) !important; border-radius:14px !important; overflow:hidden !important; }
 .blog-column-container :is(.blog-item-heading, .blog-item-subtexts, h1,h2,h3,h4,h5,h6,p,span,a) { color:#e8eef9 !important; }
