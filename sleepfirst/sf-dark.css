@@ -40,6 +40,30 @@ html, body { background:#0f1830 !important; }
 #section-TVzfTBgGGa a, #section-E5W-LAL8iG a { color:#aeb9d6 !important; }
 #section-TVzfTBgGGa a:hover, #section-E5W-LAL8iG a:hover { color:#fff !important; }
 
+/* footer LAYOUT polish — normalize GHL link-button heights so columns read tight & even.
+   Several footer links carry builder-set height + phantom inline-block leading (89px for a 2-line
+   label vs 28px for 1 line) → ragged gaps. Zero the wrapper line-box, keep the text's own line-height. */
+html body #section-TVzfTBgGGa [class*="c-button"], html body #section-TVzfTBgGGa [class*="cbutton"],
+html body #section-E5W-LAL8iG [class*="c-button"], html body #section-E5W-LAL8iG [class*="cbutton"] {
+  height:auto !important; min-height:0 !important; max-height:none !important; margin:0 !important;
+}
+html body #section-TVzfTBgGGa a[class*="cbutton"],
+html body #section-E5W-LAL8iG a[class*="cbutton"] {
+  padding:4px 0 !important; text-align:left !important; display:block !important; line-height:0 !important;
+}
+html body #section-TVzfTBgGGa .main-heading-group,
+html body #section-E5W-LAL8iG .main-heading-group {
+  height:auto !important; min-height:0 !important; max-height:none !important;
+  padding:0 !important; margin:0 !important; line-height:0 !important; font-size:0 !important;
+}
+html body #section-TVzfTBgGGa .main-heading-button,
+html body #section-E5W-LAL8iG .main-heading-button {
+  line-height:1.3 !important; font-size:15px !important; display:inline-block !important; vertical-align:top !important;
+}
+html body #section-TVzfTBgGGa a[class*="cbutton"] *,
+html body #section-E5W-LAL8iG a[class*="cbutton"] * { text-align:left !important; }
+html body #section-TVzfTBgGGa h2, html body #section-E5W-LAL8iG h2 { margin-bottom:12px !important; text-align:left !important; }
+
 /* header FIND A STORE button text navy on its light pill (global id) */
 #button-Ztn1h2S_5z_btn, #button-Ztn1h2S_5z_btn * { color:#1d295a !important; }
 
